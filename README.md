@@ -191,3 +191,9 @@ Figures were checked against court filings and regulator releases and corrected 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Related repositories
+
+- [check-if-a-company-is-legitimate](https://github.com/SharonVivenix/check-if-a-company-is-legitimate): Check if a company is legitimate with a Python scorer that weights registry, licence, web and payment evidence by cost to fake.
+- [know-your-business-kyb](https://github.com/SharonVivenix/know-your-business-kyb): Know your business KYB as code: UBO ownership graph resolution, CRN/EIN/LEI checks and risk tiering in stdlib Python.
+- [arbitrage-sports-betting](https://github.com/SharonVivenix/arbitrage-sports-betting): Arbitrage sports betting as code: an arbitrage betting calculator, an odds feed scanner and an operator side arber flagger in Python.
